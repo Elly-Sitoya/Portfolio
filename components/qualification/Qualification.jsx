@@ -1,7 +1,7 @@
 // eslint-disable-next-line no-unused-vars
-import React from 'react';
-import { motion } from 'framer-motion'; // Import motion
-import './qualification.css';
+import React from "react";
+import { motion } from "framer-motion"; // Import motion
+import "./qualification.css";
 
 const Qualification = () => {
   // Animation variants
@@ -33,7 +33,8 @@ const Qualification = () => {
       <div className="qualification__container container">
         <div className="qualification__tabs">
           <div className="qualification__button qualification__active button--flex">
-            <i className="uil uil-graduation-cap qualification__icon"></i> Education
+            <i className="uil uil-graduation-cap qualification__icon"></i>{" "}
+            Education
           </div>
         </div>
 
@@ -48,8 +49,12 @@ const Qualification = () => {
             {/* Education Entry 1 */}
             <motion.div className="qualification__data" variants={dataVariants}>
               <div>
-                <h3 className="qualification__title">Bachelor of Technology🎓</h3>
-                <span className="qualification__subtitle">REVA University - Bengaluru</span>
+                <h3 className="qualification__title">
+                  Bachelor of Science in Software Engineering
+                </h3>
+                <span className="qualification__subtitle">
+                  University of Eastern Africa Baraton - Nandi
+                </span>
                 <div className="qualification__calender">
                   <i className="uil uil-calendar-alt"></i> 2020 - 2024
                 </div>
@@ -84,10 +89,12 @@ const Qualification = () => {
                 />
               </div>
               <div>
-                <h3 className="qualification__title">Higher Secondary🧪</h3>
-                <span className="qualification__subtitle">CBSE - Bengaluru</span>
+                <h3 className="qualification__title">High School🧪</h3>
+                <span className="qualification__subtitle">
+                  Bishop Philip Anyolo Secondary School - Kakamwe
+                </span>
                 <div className="qualification__calender">
-                  <i className="uil uil-calendar-alt"></i> 2018 - 2020
+                  <i className="uil uil-calendar-alt"></i> 2016 - 2019
                 </div>
               </div>
             </motion.div>
